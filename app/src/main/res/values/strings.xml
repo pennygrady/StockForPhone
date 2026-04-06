@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">StockServer</string>
+    <string name="title_watchlist">自选</string>
+    <string name="title_settings">设置</string>
+    <string name="hint_stock_code">请输入股票代码，如 sz002009</string>
+    <string name="btn_add">添加</string>
+    <string name="stock_not_found">股票不存在，请检查代码是否正确</string>
+    <string name="btn_delete">删除</string>
+    <string name="btn_settings">设置</string>
+    <string name="title_threshold_dialog">设置价格提醒</string>
+    <string name="hint_price_upper">当股价大于XX元时提醒</string>
+    <string name="hint_price_lower">当股价小于XX元时提醒</string>
+    <string name="btn_confirm">确认</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_exit">退出</string>
 </resources>
